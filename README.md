@@ -13,12 +13,13 @@ dtcode.ai 是新一代 AI 代码编辑器的官方网站，采用 DTok.ai 的设
 - **玻璃态卡片**：半透明背景 + 毛玻璃效果
 - **Shimmer 动画**：Hero 标题的光划效果
 - **响应式设计**：完美适配移动端、平板、桌面
+- **无障碍优化**：焦点态、键盘导航、语义化标签
 
 ## 技术栈
 
-- 纯 HTML/CSS/JS（单文件）
+- 纯 HTML/CSS/JS（单页面）
 - 无需构建工具
-- 轻量级交互（Intersection Observer）
+- 轻量级交互（Intersection Observer + 移动端导航）
 - 易于部署
 
 ## 本地预览
@@ -40,10 +41,8 @@ python3 -m http.server 8000
 
 ```
 dtcode-landing/
-├── index.html       # 主页面
-├── generate.py      # 生成脚本
-├── README.md        # 项目文档
-└── assets/          # 资源文件夹
+├── index.html       # 主页面（单一源码）
+└── README.md        # 项目文档
 ```
 
 ## 部署
@@ -62,7 +61,7 @@ dtcode-landing/
 
 1. **Hero 区域** - 核心卖点 + Shimmer 动画
 2. **数据亮点** - 4 个关键指标
-3. **核心功能** - Bento Grid 布局
+3. **核心功能** - Bento Grid 布局 + SVG 图标
 4. **工作流程** - 3 步使用指南
 5. **真实案例** - 用户故事
 6. **定价方案** - 免费版/专业版/企业版
@@ -76,8 +75,25 @@ dtcode-landing/
 - 色彩系统：深色主题 + 紫蓝青渐变
 - 排版系统：PingFang SC 字体栈
 - 组件样式：玻璃态卡片、渐变文字
-- 动画效果：淡入上移、悬停变换
+- 动画效果：淡入上移、悬停变换（支持 prefers-reduced-motion）
 - 布局模式：1200px 容器、响应式网格
+
+## 无障碍特性
+
+- ✅ 键盘导航支持
+- ✅ 焦点态可见（`:focus-visible`）
+- ✅ Skip link（跳转到主内容）
+- ✅ 语义化 HTML（`<main>`, `<nav>`, `<section>`）
+- ✅ 最小触达面积 44x44px
+- ✅ 动画降级（`prefers-reduced-motion`）
+- ✅ ARIA 属性支持
+
+## 移动端优化
+
+- ✅ 汉堡菜单导航
+- ✅ 响应式布局（375px, 768px, 1024px, 1440px）
+- ✅ 触摸友好的交互元素
+- ✅ 移动端性能优化
 
 ## License
 
